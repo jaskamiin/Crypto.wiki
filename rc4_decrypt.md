@@ -19,15 +19,22 @@ The decrypted string.
 
 int main()
 {
-    char* encrypted = rc4_encrypt("Hello, World!", "1234567890");
-    char* decrypted = rc4_decrypt(encrypted, "1234567890");
+    //Message encrypted using key '1234567890'
+    char* message = "8249996D37763216ABfB750D29";
 
-    printf("Encrypt 'Hello, World!' with key '1234567890':\n\t%s\n", encrypted);
+    char* decrypted = rc4_decrypt(message, "1234567890");
+
     printf("The encrypted string %s actually contains the message:\n\t'%s'\n", decrypted);
 
-    free(encrypted);
     free(decrypted);
 
     return 0;
 }
+```
+
+Output: 
+
+```
+The encrypted string %s actually contains the message:
+    'Hello, World!'
 ```
