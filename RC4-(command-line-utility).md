@@ -2,8 +2,8 @@
 
 
 ### How to Install or Compile
-* `rc4/bin/` has executables (just windows for now)
-* Compilation:
+* Download executable from `rc4/bin/` and place in system PATH
+* Or compile by hand:
   * Use makefile included (not tested yet)
   * GCC (tested): `$ gcc -std=c99 -O3 -o rc4 -Wall -Wextra -pedantic argutils.c rc4.c`
 
