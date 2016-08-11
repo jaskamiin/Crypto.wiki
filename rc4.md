@@ -1,10 +1,10 @@
-The actual implementation of RC4, not visible to users. Instead, use `[rc4encrypt](https://github.com/jaskamiin/Crypto/wiki/rc4_encrypt)` or `[rc4decrypt](https://github.com/jaskamiin/Crypto/wiki/rc4_encrypt)`.
+The actual implementation of RC4, not visible to users. Instead, use [`rc4_encrypt`](https://github.com/jaskamiin/Crypto/wiki/rc4_encrypt) or [`rc4_decrypt`](https://github.com/jaskamiin/Crypto/wiki/rc4_encrypt).
 
 ## Definition
-`static char* rc4_decrypt(const char* message, const char* key, bool encrypted);`
+`static char* rc4(const char* message, const char* key, bool encrypted);`
 
 ## Parameters
-`message` : The message to be decrypted.
+`message` : The message to be encrypted/decrypted.
 
 `key` : the key to use for the process
 
