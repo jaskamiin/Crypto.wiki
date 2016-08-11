@@ -8,7 +8,7 @@
   * GCC (tested): `$ gcc -std=c99 -O3 -o rc4 -Wall -Wextra -pedantic argutils.c rc4.c`
 
 ### Using the command
-Usage: `$ rc4 -m message -k key [-o outputFile]`
+Usage: `$ rc4 -m message -k key [-o outputFile] [-d -h] `
 
 Required switches:
 * `-m`: Message on which to use cipher. Can be:
@@ -19,7 +19,9 @@ Required switches:
   * explicitly given, like `-k A key for your thoughts, sir.`
 
 Optional:
+* `-d` : Specify to decrypt the message instead of (default) encrypt
 * `-o` : Specify output file. If left out, default is a file called `out` (no extension) in current directory.
+* `-h` : Output will be printed to console instead of a file
 
 ### Examples
 * `$ rc4 -m Encrypt this message. -k mykey -o outfile.txt`
