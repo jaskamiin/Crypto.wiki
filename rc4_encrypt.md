@@ -1,4 +1,4 @@
-Used to specify encryption to `rc4`, as opposed to decryption.
+Used to specify encryption to `rc4`, as opposed to [decryption](https://github.com/jaskamiin/Crypto/wiki/rc4_decrypt).
 
 ## Definition
 `char* rc4_encrypt(const char* message, const char* key);`
